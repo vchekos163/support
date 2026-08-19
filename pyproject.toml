@@ -1,0 +1,20 @@
+[project]
+name = "support"
+version = "0.1.0"
+description = "Local PII anonymization and LLM-based triage prototype for helpdesk tickets"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.3.0",
+    "cryptography>=47.0.0",
+    "jupyter>=1.1.1",
+    "langchain>=0.3.0",
+    "langchain-community>=0.3.0",
+    "ollama>=0.6.2",
+    "openai>=1.109.0",
+    "pymysql>=1.1.3",
+    "pypdf>=6.1.0",
+    "python-dotenv>=1.2.2",
+    "sentence-transformers>=5.1.0",
+    "tqdm>=4.67.3",
+]

@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+
+# Output
+output/*
+support_tickets/*
+chroma_db/
+
+.claude/*
+
+# Archives
+*.zip
+
+# Guides
+docs/
